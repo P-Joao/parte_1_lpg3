@@ -1,0 +1,24 @@
+# Arquivos compilados do Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Pastas de build (Maven e Gradle)
+target/
+build/
+out/
+
+# Arquivos de log
+*.log
+
+# Pastas de configuração de IDEs
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
